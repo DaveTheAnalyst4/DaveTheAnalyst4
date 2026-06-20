@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi there 👋
 
-<!--
-**DaveTheAnalyst4/DaveTheAnalyst4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm David Gbadebo, a Data Analyst passionate about transforming data into actionable insights and building solutions that drive informed decision-making.
 
-Here are some ideas to get you started:
+🛠️ Tools & Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* SQL
+* Excel
+* Power BI
+* Python
+* MySQL
+* Pandas
+* Data Cleaning
+* Exploratory Data Analysis (EDA)
+
+CHECK THE RESPOSITORY BELOW FOR MY LATEST PROJECTS.
